@@ -9,6 +9,18 @@
     "geom:bbox":"31.76233,-19.53401,31.76233,-19.53401",
     "geom:latitude":-19.53401,
     "geom:longitude":31.76233,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Bangure",
+    "gn:country_code":"ZW",
+    "gn:dem":977,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047292,
+    "gn:latitude":-19.53401,
+    "gn:longitude":31.76233,
+    "gn:modification_date":"2019-05-20",
+    "gn:name":"Bangure",
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890416491 (Buhera), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047292"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090066,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Bangure",
     "wof:parent_id":890416491,
     "wof:placetype":"locality",

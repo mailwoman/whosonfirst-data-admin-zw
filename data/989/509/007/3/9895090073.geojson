@@ -9,7 +9,19 @@
     "geom:bbox":"30.87674,-17.8415,30.87674,-17.8415",
     "geom:latitude":-17.8415,
     "geom:longitude":30.87674,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Harare Western Suburbs",
+    "gn:country_code":"ZW",
+    "gn:dem":1460,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132735,
+    "gn:latitude":-17.8415,
+    "gn:longitude":30.87674,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Harare Western Suburbs",
     "gn:population":15556,
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108784913 (Zvimba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132735: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132735"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895090073,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Harare Western Suburbs",
     "wof:parent_id":1108784913,
     "wof:placetype":"locality",
