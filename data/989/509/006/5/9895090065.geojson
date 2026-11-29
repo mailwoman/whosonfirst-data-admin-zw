@@ -9,6 +9,18 @@
     "geom:bbox":"31.71595,-19.37564,31.71595,-19.37564",
     "geom:latitude":-19.37564,
     "geom:longitude":31.71595,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Mudanda",
+    "gn:country_code":"ZW",
+    "gn:dem":1049,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047291,
+    "gn:latitude":-19.37564,
+    "gn:longitude":31.71595,
+    "gn:modification_date":"2019-05-20",
+    "gn:name":"Mudanda",
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890416491 (Buhera), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047291: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047291"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090065,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Mudanda",
     "wof:parent_id":890416491,
     "wof:placetype":"locality",

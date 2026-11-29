@@ -9,7 +9,19 @@
     "geom:bbox":"29.35259,-20.94999,29.35259,-20.94999",
     "geom:latitude":-20.94999,
     "geom:longitude":29.35259,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Khumalo",
+    "gn:country_code":"ZW",
+    "gn:dem":848,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13645792,
+    "gn:latitude":-20.94999,
+    "gn:longitude":29.35259,
+    "gn:modification_date":"2026-06-16",
+    "gn:name":"Khumalo",
     "gn:population":50,
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890416475 (Gwanda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645792: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645792"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895090075,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Khumalo",
     "wof:parent_id":890416475,
     "wof:placetype":"locality",

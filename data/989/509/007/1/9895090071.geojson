@@ -9,6 +9,19 @@
     "geom:bbox":"30.1971,-17.70071,30.1971,-17.70071",
     "geom:latitude":-17.70071,
     "geom:longitude":30.1971,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Murombedzi",
+    "gn:country_code":"ZW",
+    "gn:dem":1311,
+    "gn:elevation":1500,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12450844,
+    "gn:latitude":-17.70071,
+    "gn:longitude":30.1971,
+    "gn:modification_date":"2022-03-28",
+    "gn:name":"Murombedzi",
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108784913 (Zvimba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12450844: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12450844"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895090071,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Murombedzi",
     "wof:parent_id":1108784913,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"32.51677,-19.55063,32.51677,-19.55063",
     "geom:latitude":-19.55063,
     "geom:longitude":32.51677,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Chakohwa",
+    "gn:country_code":"ZW",
+    "gn:dem":626,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047307,
+    "gn:latitude":-19.55063,
+    "gn:longitude":32.51677,
+    "gn:modification_date":"2019-05-21",
+    "gn:name":"Chakohwa",
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890416481 (Chimanimani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047307: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047307"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090068,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Chakohwa",
     "wof:parent_id":890416481,
     "wof:placetype":"locality",

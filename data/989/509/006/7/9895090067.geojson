@@ -9,6 +9,18 @@
     "geom:bbox":"31.70453,-19.49293,31.70453,-19.49293",
     "geom:latitude":-19.49293,
     "geom:longitude":31.70453,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Njarima",
+    "gn:country_code":"ZW",
+    "gn:dem":982,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12047302,
+    "gn:latitude":-19.49293,
+    "gn:longitude":31.70453,
+    "gn:modification_date":"2019-05-20",
+    "gn:name":"Njarima",
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890416491 (Buhera), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12047302: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12047302"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090067,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Njarima",
     "wof:parent_id":890416491,
     "wof:placetype":"locality",

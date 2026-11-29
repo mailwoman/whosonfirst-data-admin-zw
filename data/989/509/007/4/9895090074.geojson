@@ -9,6 +9,18 @@
     "geom:bbox":"29.43726,-16.88264,29.43726,-16.88264",
     "geom:latitude":-16.88264,
     "geom:longitude":29.43726,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Magunje",
+    "gn:country_code":"ZW",
+    "gn:dem":1157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13406586,
+    "gn:latitude":-16.88264,
+    "gn:longitude":29.43726,
+    "gn:modification_date":"2025-07-16",
+    "gn:name":"Magunje",
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890416471 (Hurungwe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13406586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13406586"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090074,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Magunje",
     "wof:parent_id":890416471,
     "wof:placetype":"locality",

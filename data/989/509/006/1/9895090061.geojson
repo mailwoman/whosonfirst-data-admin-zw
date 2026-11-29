@@ -9,6 +9,18 @@
     "geom:bbox":"31.6804,-22.06941,31.6804,-22.06941",
     "geom:latitude":-22.06941,
     "geom:longitude":31.6804,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Sango",
+    "gn:country_code":"ZW",
+    "gn:dem":457,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":881671,
+    "gn:latitude":-22.06941,
+    "gn:longitude":31.6804,
+    "gn:modification_date":"2019-08-15",
+    "gn:name":"Sango",
+    "gn:timezone":"Africa/Harare",
     "iso:country":"ZW",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890428881 (Chiredzi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 881671: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/881671"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895090061,
-    "wof:lastmodified":1795735179,
+    "wof:lastmodified":1795933300,
     "wof:name":"Sango",
     "wof:parent_id":890428881,
     "wof:placetype":"locality",
